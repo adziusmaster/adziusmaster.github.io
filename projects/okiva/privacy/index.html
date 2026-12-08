@@ -51,7 +51,7 @@
       <p class="lede">Okiva tells a family when the phone of someone they look after has not been used for
       longer than usual. To do that it needs to know <strong>when</strong> that phone was last used, and
       nothing about <strong>how</strong>. This policy explains what it stores, why, and for how long.</p>
-      <p class="mono">Last updated 7 December 2026</p>
+      <p class="mono">Last updated 8 December 2026</p>
     </div>
 
     <section class="section">
@@ -90,7 +90,7 @@
         <ul>
           <li><strong>Every phone:</strong> its random identifier, the app&rsquo;s language and version, and when it was set up and last seen &mdash; to run the service in your language.</li>
           <li><strong>The names you type:</strong> the person looked after (for example &ldquo;Mum&rdquo;) and each family member &mdash; to show who is who, and who is handling an alert.</li>
-          <li><strong>The settings:</strong> usual waking hours, the alert time and the time zone &mdash; so quiet hours at night never count.</li>
+          <li><strong>The settings:</strong> usual waking hours, the alert time and the time zone of the person looked after (taken from their phone) &mdash; so quiet hours at night never count, wherever the family lives.</li>
           <li><strong>From the phone of the person looked after</strong>, about every 15 minutes: the <em>time</em> of the last sign of use (screen switched on, phone unlocked, the app opened, steps taken, the charger plugged in or out, or &ldquo;I&rsquo;m OK&rdquo; tapped), the battery level, whether it is charging, and whether Okiva&rsquo;s four permissions are still allowed &mdash; to notice inactivity, and to tell the family when the phone stops reporting or a setting blocks Okiva.</li>
           <li><strong>Alerts:</strong> when an alert started, which family member said &ldquo;I&rsquo;m on it&rdquo;, and when it ended.</li>
           <li><strong>Family phones:</strong> a Firebase push token &mdash; to deliver alerts at once.</li>
@@ -107,7 +107,8 @@
       <p class="section-label">Who else handles data</p>
       <div class="prose">
         <ul>
-          <li><strong>Hetzner Online GmbH</strong> hosts our server in Germany (EU). Daily database backups stay on that server and are kept for 14 days.</li>
+          <li><strong>Hetzner Online GmbH</strong> hosts our server in Germany (EU). Daily database backups are kept on that server for 14 days.</li>
+          <li><strong>Lech Digital&rsquo;s own server in the Netherlands</strong> keeps a copy of those backups, also for 14 days, so a fault at the host cannot lose them.</li>
           <li><strong>Google Firebase Cloud Messaging</strong> delivers alerts to family phones. Google receives the push token and the alert&rsquo;s text, which includes the name you gave (for example &ldquo;Mum: no activity&rdquo;).</li>
           <li><strong>Google Play</strong> handles payments for Okiva Family. We never see card details; our server asks Google whether a purchase is valid.</li>
         </ul>
@@ -132,7 +133,9 @@
         <ul>
           <li>The individual reports from the phone of the person looked after: 30 days.</li>
           <li>Everything else about a family: as long as it uses Okiva. When the last family member taps <strong>Stop looking after</strong>, the person&rsquo;s name, settings, reports, alerts and purchase records are deleted at once, and leave the backups within 14 days.</li>
-          <li>A family member who leaves is removed from the family at once.</li>
+          <li>A family member who leaves, or is removed by the person who set the family up, is removed at once.</li>
+          <li>When the person looked after taps <strong>Stop sharing</strong> on their own phone, or connects it to another family, the reports from that phone are deleted at once and the family is told.</li>
+          <li>A phone that belongs to no family and is not looked after is forgotten after 30 days without use. Six-digit codes are deleted a day after they expire or are used.</li>
         </ul>
       </div>
     </section>
@@ -140,8 +143,9 @@
     <section class="section" id="delete">
       <p class="section-label">Deleting your data</p>
       <div class="prose">
-        <p>In the app: open the person, then <strong>Stop looking after</strong>. Uninstalling the app on the
-        phone of the person looked after stops all reports. You can also email
+        <p>In the app: open the person, then <strong>Stop looking after</strong>. On the phone of the person
+        looked after, <strong>Stop sharing</strong> ends the reports at once; uninstalling the app there stops
+        them too. You can also email
         <a href="mailto:andrzej@lechdigital.nl">andrzej@lechdigital.nl</a>, and we delete everything linked to
         your phone within 30 days.</p>
       </div>
