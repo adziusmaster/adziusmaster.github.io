@@ -126,7 +126,7 @@
   </url>
   <url>
     <loc>https://lechdigital.nl/projects/okiva/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -135,5 +135,29 @@
     <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lechdigital.nl/projects/okiva/check-on-elderly-parent-living-alone/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lechdigital.nl/projects/okiva/rodzic-mieszka-sam-opieka-z-zagranicy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lechdigital.nl/projects/okiva/ouder-woont-alleen-mantelzorg-op-afstand/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lechdigital.nl/projects/okiva/eltern-leben-allein-aus-der-ferne/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

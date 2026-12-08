@@ -772,6 +772,81 @@ a.card:focus-visible::after { opacity: 1; }
   color: var(--muted);
 }
 
+/* --- 12b. Articles (guides under a project, e.g. projects/okiva/<slug>/) -- */
+
+.article-head h1 {
+  font-size: clamp(2.2rem, 5.6vw, 3.6rem);
+  line-height: 0.95;
+  max-width: 22ch;
+}
+
+.article-meta {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+  margin-bottom: 22px;
+}
+
+.article .prose { max-width: 68ch; }
+.article .prose h2 { margin-top: 1.6em; }
+.article .prose h2:first-child { margin-top: 0; }
+.article .prose ul,
+.article .prose ol { padding-left: 1.2em; margin: 0 0 1.15em; }
+.article .prose li { margin-bottom: 0.45em; }
+
+.compare-wrap { overflow-x: auto; margin: 0 0 1.4em; }
+.compare {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.compare th,
+.compare td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--hairline);
+}
+.compare thead th {
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: var(--amber);
+  border-bottom: 1px solid var(--hairline-strong);
+}
+.compare tbody th { color: var(--paper); font-weight: 500; }
+
+.notice {
+  border: 1px solid var(--hairline-strong);
+  padding: 16px 18px;
+  margin: 0 0 1.15em;
+  color: var(--paper);
+}
+
+.sources { font-size: 0.86rem; }
+.sources li { overflow-wrap: anywhere; }
+
+.article-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+  max-width: 70ch;
+}
+.article-links .lang {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  color: var(--dim);
+  margin-right: 10px;
+}
+
 /* --- 13. Focus -------------------------------------------------------- */
 
 :focus-visible {
