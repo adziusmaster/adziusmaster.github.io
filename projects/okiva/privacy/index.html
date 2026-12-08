@@ -51,7 +51,7 @@
       <p class="lede">Okiva tells a family when the phone of someone they look after has not been used for
       longer than usual. To do that it needs to know <strong>when</strong> that phone was last used, and
       nothing about <strong>how</strong>. This policy explains what it stores, why, and for how long.</p>
-      <p class="mono">Last updated 8 December 2026</p>
+      <p class="mono">Last updated 8 December 2026 (evening)</p>
     </div>
 
     <section class="section">
@@ -91,15 +91,14 @@
           <li><strong>Every phone:</strong> its random identifier, the app&rsquo;s language and version, and when it was set up and last seen &mdash; to run the service in your language.</li>
           <li><strong>The names you type:</strong> the person looked after (for example &ldquo;Mum&rdquo;) and each family member &mdash; to show who is who, and who is handling an alert.</li>
           <li><strong>The settings:</strong> usual waking hours, the alert time and the time zone of the person looked after (taken from their phone) &mdash; so quiet hours at night never count, wherever the family lives.</li>
-          <li><strong>From the phone of the person looked after</strong>, about every 15 minutes: the <em>time</em> of the last sign of use (screen switched on, phone unlocked, the app opened, steps taken, the charger plugged in or out, or &ldquo;I&rsquo;m OK&rdquo; tapped), the battery level, whether it is charging, and whether Okiva&rsquo;s four permissions are still allowed &mdash; to notice inactivity, and to tell the family when the phone stops reporting or a setting blocks Okiva.</li>
+          <li><strong>From the phone of the person looked after</strong>, about every 15 minutes: the <em>time</em> of the last sign of use (phone unlocked, the screen touched or kept on for a few minutes, the charger plugged in or out, or &ldquo;I&rsquo;m OK&rdquo; tapped), the battery level, whether it is charging, and whether Okiva&rsquo;s permissions are still allowed &mdash; to notice inactivity, and to tell the family when the phone stops reporting or a setting blocks Okiva.</li>
           <li><strong>Alerts:</strong> when an alert started, which family member said &ldquo;I&rsquo;m on it&rdquo;, and when it ended.</li>
           <li><strong>Family phones:</strong> a Firebase push token &mdash; to deliver alerts at once.</li>
           <li><strong>Okiva Family purchases:</strong> Google Play&rsquo;s purchase token, the plan, and until when it is paid.</li>
         </ul>
         <p>The phone of the person looked after works these signs out itself. Android&rsquo;s usage statistics
         are read only for the times of screen and unlock events; the names of apps, and anything done in them,
-        never leave the phone. The step counter is compared on the phone, and only &ldquo;there were new
-        steps&rdquo; becomes a time.</p>
+        never leave the phone. Okiva does not count steps and uses no motion or health sensors.</p>
       </div>
     </section>
 
