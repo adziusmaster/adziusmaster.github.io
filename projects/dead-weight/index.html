@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dead Weight — Andrzej Lech</title>
-<meta name="description" content="Dead Weight: twenty days in an attic at the end of the world. A hand-drawn survival game where every choice is a dice throw you never see. Why I built it, and how the dice work. Android, in development.">
+<title>Dead Weight: Zombie Survival Story Game Set in Warsaw (Android)</title>
+<meta name="description" content="Dead Weight is a hand-painted zombie survival story for Android: 21 days on the top floor of a Warsaw block, three survivors, many endings. Plays offline, no ads.">
 <link rel="canonical" href="https://lechdigital.nl/projects/dead-weight/">
 <meta name="author" content="Andrzej Lech">
 <meta name="color-scheme" content="dark">
@@ -14,9 +14,9 @@
 <meta property="og:site_name" content="Lech Digital">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://lechdigital.nl/projects/dead-weight/">
-<meta property="og:title" content="Dead Weight — twenty days in the attic">
-<meta property="og:description" content="A hand-drawn survival game where every choice is a dice throw you never see. You can tilt the odds. You can never be sure.">
-<meta property="og:image" content="https://lechdigital.nl/assets/img/dead-weight/ewa-window.jpg">
+<meta property="og:title" content="Dead Weight — 21 days on the top floor in Warsaw">
+<meta property="og:description" content="A hand-painted zombie survival story: one painted scene and one decision a day, three survivors, and a city that falls in its own way.">
+<meta property="og:image" content="https://lechdigital.nl/assets/img/dead-weight/warsaw-window.jpg">
 
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
@@ -34,8 +34,10 @@
   "@type": "VideoGame",
   "name": "Dead Weight",
   "url": "https://lechdigital.nl/projects/dead-weight/",
-  "description": "A hand-drawn survival game: twenty days in an attic at the end of the world, where every choice is a hidden dice throw.",
+  "description": "A hand-painted zombie survival story: 21 days on the top floor of a Warsaw block, with three survivors and many endings.",
   "gamePlatform": "Android",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.lechdigital.deadweight",
+  "inLanguage": ["en", "pl", "nl", "es"],
   "genre": ["Survival", "Interactive fiction"],
   "author": { "@type": "Person", "name": "Andrzej Lech", "url": "https://lechdigital.nl/" }
 }
@@ -67,15 +69,16 @@
       <span class="section-label">[ Project ] &nbsp;Dead Weight</span>
       <h1>Dead Weight</h1>
       <p class="lede">
-        Twenty days in an attic at the end of the world. The door is nailed shut, the ladder to
-        the roof is pulled up, and everything you own is on one shelf. Every choice you make is a
-        dice throw you never see. You can tilt the odds. You can never be sure.
+        Warsaw is falling. You have a top-floor flat, a shelf of tins, and twenty-one days. Every day
+        is a painted scene and a decision: open the door to the knock, or keep still. What you
+        choose comes back. People remember.
       </p>
       <div class="project-links">
+        <a href="https://play.google.com/store/apps/details?id=com.lechdigital.deadweight&amp;referrer=utm_source%3Dlechdigital%26utm_medium%3Dwrite-up" rel="noopener">Get it on Google Play &rarr;</a>
         <a href="privacy/">Privacy policy &rarr;</a>
         <span class="project-note">
-          <strong>In development</strong> &mdash; Android. There is a 1.0.0 test build; it is not on
-          Google Play yet.
+          <strong>Live</strong> on Google Play &mdash; Android. Plays offline, no ads. An optional tip
+          changes nothing in the game. English, Polish, Dutch and Spanish.
         </span>
       </div>
     </div>
@@ -84,9 +87,9 @@
   <section class="section">
     <div class="wrap">
       <figure class="project-shot">
-        <img src="../../assets/img/dead-weight/ewa-window.jpg" width="1600" height="761"
-             alt="Ewa, a nurse, stands at the window of her father's attic flat. Across the street a woman waves from her window. A caption reads: a curtain moves in the building opposite. Two choices: wave back, or get away from the window.">
-        <figcaption>Day one, in Ewa&rsquo;s father&rsquo;s flat. Wave back, or get away from the window? You won&rsquo;t know for days what that woman really is.</figcaption>
+        <img src="../../assets/img/dead-weight/warsaw-window.jpg" width="1600" height="900"
+             alt="A rainy Warsaw street seen from a top-floor window, the Palace of Culture in the distance. In the building opposite a woman stands at her window. A card reads: she's looking straight at mine. Two choices: wave back, or get away from the window.">
+        <figcaption>Day one, from Bram&rsquo;s window in Wola. Wave back, or get away from the window?</figcaption>
       </figure>
     </div>
   </section>
@@ -118,34 +121,29 @@
 
   <section class="section">
     <div class="wrap">
-      <span class="section-label">[ 02 ] &nbsp;The dice</span>
-      <h2>Every choice is a throw you never see</h2>
+      <span class="section-label">[ 02 ] &nbsp;The odds</span>
+      <h2>Five candles instead of a percentage</h2>
       <div class="prose">
         <p>
-          <strong>You see &ldquo;risky&rdquo;, never the odds.</strong> Twenty-seven of the game&rsquo;s
-          seventy-eight choices roll a hidden die. Each has a base chance, and the run moves it: a
-          crowbar helps you pry a door, two days without water hurt every roll you make, a bite you
-          are hiding hurts more. The chance is always kept between 5% and 95%. Nothing is ever
-          certain, and nothing is ever hopeless.
+          <strong>A gamble shows its odds as candles.</strong> One lit candle is a long shot, five are
+          near certain, and the card says who helps: a braced door, a friend&rsquo;s hands, a
+          nurse&rsquo;s training. You know what you are risking. You still don&rsquo;t know how it ends.
         </p>
         <p>
-          <strong>The world has secrets from the first morning.</strong> The woman across the
-          street is honest, or bait for the men in her stairwell, or bitten and hiding it. The run
-          decides which before you ever see her, and the game only tells you at the end. The same
-          choice &mdash; let her in &mdash; saves one run and ends another.
+          <strong>The shelf is the other half of it.</strong> Every morning you choose what to eat and
+          drink, and whether to share. Hunger, thirst and wounds add up, and a bite gives you days, not
+          weeks. In the afternoon you search the stairwell or the basement, put pots out for the
+          rain, brace the door, or turn the radio dial. Some nights don&rsquo;t let you sleep.
         </p>
         <p>
-          <strong>Bodies are not hit points.</strong> The third day without water kills you. Food
-          takes about three weeks, but hunger makes you weak within days, and weak people lose
-          their rolls. A wound can be dressed. A bite cannot: you get one last day, and you choose
-          what it&rsquo;s for.
+          <strong>The city falls in its own way.</strong> Behind every run is an outbreak that spreads
+          like a real epidemic. The world holds, burns out, or falls, and the radio tells you which.
+          The lights go out, the taps run dry, the dead fill the stairwell. Noise brings them.
         </p>
         <p>
-          <strong>Playing it safe is a trap.</strong> Every safe option costs something quiet:
-          morale, a day of water, a chance that won&rsquo;t come back. To check the balance, bots play
-          thousands of runs after every change. A bot that takes random choices survives about a
-          third of the time with each of the three survivors. One that always plays it safe mostly
-          dies of thirst before day twenty.
+          <strong>Bots check the balance.</strong> There are three difficulties, and bots play them
+          a thousand runs at a time. When the difficulties came in, a careful bot survived 89% of its runs on
+          the kindest one, 77% on the middle one and 50% on the hardest.
         </p>
       </div>
     </div>
@@ -153,26 +151,25 @@
 
   <section class="section">
     <div class="wrap">
-      <span class="section-label">[ 03 ] &nbsp;Three people, three flats</span>
-      <h2>Who&rsquo;s in the attic?</h2>
+      <span class="section-label">[ 03 ] &nbsp;Three people, three districts</span>
+      <h2>Who&rsquo;s on the top floor?</h2>
       <div class="prose">
         <p>
-          <strong>Ewa</strong>, a night-shift nurse, came to her father&rsquo;s flat when the hospital
-          stopped answering. <strong>Marek</strong>, a carpenter, was turning an attic into a studio
-          for a client who never came back. <strong>Ola</strong>, a bike courier, ran up the stairs
-          instead of down when the street filled with screaming. Each has their own flat, their own
-          story events and their own strengths: Ewa reads wounds and bites, Marek builds, Ola runs
-          and climbs.
+          <strong>Ewa</strong>, a night-shift nurse, saw the first patients on Wolska and knows how this
+          goes. <strong>Bram</strong>, a carpenter from Rotterdam, is grounded at Ok&#281;cie with a ticket
+          home; he can&rsquo;t read Polish, but he can make a door hold. <strong>Carmen</strong>, an
+          Erasmus architecture student from Barcelona, delivers food on a fixie and is quick on the roofs.
         </p>
         <p>
-          Their flats fall apart with the city, in four stages from a tidy home on day one to a
-          wreck by the end, and the survivors change with them: worn, injured, or bitten.
+          Each has their own district (&#346;r&oacute;dmie&#347;cie, Wola, Praga), their own neighbours, their
+          own radio and their own way out. Every evening the survivor writes a page of a diary in their own words,
+          and at the end you can read the whole of it.
         </p>
       </div>
       <figure class="project-shot" style="margin-top:34px">
-        <img src="../../assets/img/dead-weight/survivors.jpg" width="1500" height="760" loading="lazy"
-             alt="The three survivors side by side: Ewa in scrubs and a grey cardigan, Marek in a flat cap and work jacket, Ola in a bike helmet and hi-vis vest.">
-        <figcaption>Ewa, 34 &middot; Marek, 52 &middot; Ola, 23</figcaption>
+        <img src="../../assets/img/dead-weight/top-floor.jpg" width="1600" height="900" loading="lazy"
+             alt="The survivor screen, titled Who's on the top floor?, with three cards: Ewa, 34, night-shift nurse; Bram, 46, carpenter from Rotterdam; Carmen, 22, Erasmus student and bike courier. Above them three difficulties: A full shelf, Caught out, Dead weight.">
+        <figcaption>Ewa, 34 &middot; Bram, 46 &middot; Carmen, 22</figcaption>
       </figure>
     </div>
   </section>
@@ -180,31 +177,30 @@
   <section class="section">
     <div class="wrap">
       <span class="section-label">[ 04 ] &nbsp;What I learned</span>
-      <h2>A room is not a screen with paper on it</h2>
+      <h2>The picture has to agree with the story</h2>
       <div class="prose">
         <p>
           <strong>The first version was boring, and I said so.</strong> It had the rules and the
-          dice, and you read it all off a diary page that covered half the room. So the room became
-          the stage: the survivor stands in it and walks to the window when something happens
-          outside, their thoughts are speech bubbles, the radio talks from the table, and in the
-          morning you tap the shelf to eat and the door to nail another plank.
+          dice, and you read it all off a diary page that covered half the room. The second went the
+          other way: a room full of things to tap, projects, barter and searches, and the card that carried
+          the story was the smallest part of it. The version in the store starts from the story: a
+          painting, a card, a decision.
         </p>
         <p>
-          <strong>The window is the television.</strong> Soldiers and people running in the first
-          days, then the dead, then scavengers with rifles, and the burnt-out Humvee that stays below
-          the window from day ten. The city falls apart where you can see it.
+          <strong>Text and painting must not contradict each other.</strong> A playtest found the radio saying
+          the city had been shelled while the window showed it whole. Now the state of the world picks
+          the painting, and a card that needs someone in the picture is only drawn when the painting
+          really shows them.
         </p>
         <p>
           <strong>The rules are one small, pure library.</strong> Every run is a seed plus the list
-          of what you did, so a save is just that list, replayed, and a future server could check
-          any run the same way. A self-check on the phone proves it rolls exactly what the tests
-          roll.
+          of what you did, so a save is just that list, replayed. The tests, the bots and the phone
+          all run the same code.
         </p>
         <p>
           <strong>The art is generated, then built into a world.</strong> The comic-book look comes
-          from images I generated with Gemini from my own prompts. Scripts cut them out, and the
-          game lights them: a candle that flickers, rain and lightning on the glass, the night
-          turning everything blue.
+          from images I generated with Gemini from my own prompts. Nobody is cut out and pasted into a
+          room: everyone you meet is in the picture.
         </p>
       </div>
     </div>
@@ -220,7 +216,6 @@
         <span>.NET 10</span>
         <span>Python</span>
         <span>Gemini</span>
-        <span>45 tests</span>
       </div>
       <p style="margin-top:34px"><a class="back" href="../../index.html#garage">&larr; &nbsp;Back to the garage</a></p>
     </div>
