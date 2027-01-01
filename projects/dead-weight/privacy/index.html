@@ -62,9 +62,9 @@
           <li>No sign-up, no account. We do not ask for your name, email address or anything else.</li>
           <li>Your run is saved on your phone. The game sends nothing to us; we have no server for it.</li>
           <li>Google Play Games is optional. If you are signed in to it, your achievements and a copy of your run are kept in your Google account.</li>
-          <li>The optional &ldquo;Support the game&rdquo; purchases are handled by Google Play. We never see your payment details.</li>
-          <li>There are no ads, no analytics, no crash-reporting service and no trackers.</li>
-          <li>The Unity engine sends Unity Technologies anonymous technical information about your device when the game starts.</li>
+          <li>The optional &ldquo;Support the game&rdquo; purchases are handled by Google Play, through Unity&rsquo;s purchasing module, which also tells Unity about the purchase. We never see your payment details.</li>
+          <li>There are no ads and no trackers, and we run no analytics and no crash-reporting service.</li>
+          <li>The Unity engine sends Unity Technologies technical information about your device when the game starts.</li>
         </ul>
       </div>
     </section>
@@ -99,7 +99,12 @@
         Google the achievements you earn and a copy of your saved run, and Google keeps them in your account.
         The game doesn&rsquo;t ask for your name or email address and passes nothing from your profile to us.</p>
         <p><strong>Purchases.</strong> If you choose to support the game, Google Play takes the payment. The
-        game learns only whether the purchase went through. As with every app on Google Play, Google shows us
+        game learns only whether the purchase went through. The game uses Unity&rsquo;s purchasing module for this. When
+        you start, complete or abandon a purchase, and only then, it sends Unity Technologies what was bought, the price,
+        the order number and Google Play&rsquo;s receipt, and technical information: the phone model, the Android
+        version, the language, the storage size, when the game was installed and a technical identifier where there
+        is one. Unity can also work out the country from the internet address. Unity uses this to run and improve its
+        purchasing service. As with every app on Google Play, Google shows us
         order information, such as the order number, the amount and the country, but never your card details.</p>
         <p><strong>Updates and ratings.</strong> The game asks Google Play whether a newer version is
         available, and now and then shows Google Play&rsquo;s own window for rating the game. A rating or review
@@ -113,10 +118,10 @@
       <p class="section-label">The Unity engine</p>
       <div class="prose">
         <p>Dead Weight is built with Unity, by Unity Technologies. The free Unity licence sends Unity
-        anonymous technical information about the device when the game starts, such as the
+        technical information about the device when the game starts, such as the
         phone model, the Android version, the graphics hardware and the screen size, which Unity uses to
-        improve its engine. It does not include anything you do in the game. Apart from this and
-        the Google Play services above, the game makes no connections.</p>
+        improve its engine; it can include a technical identifier of the installation. It does not include
+        your name or anything you do in the game. Apart from this and what is described under Google Play above, the game makes no connections.</p>
         <p>Unity&rsquo;s own analytics, ads and crash-reporting services are switched off. Unity
         describes what it collects in its
         <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">player privacy policy</a>.</p>
@@ -128,7 +133,7 @@
       <div class="prose">
         <ul>
           <li>We do not show advertisements.</li>
-          <li>We do not use analytics, a crash-reporting service or trackers.</li>
+          <li>We do not run analytics, a crash-reporting service or trackers.</li>
           <li>We do not sell or share data, because the game sends us none.</li>
           <li>We do not collect your location, contacts, photos, camera or microphone.</li>
         </ul>
@@ -140,8 +145,7 @@
       <div class="prose">
         <p>Uninstalling the game, or clearing its storage in Android&rsquo;s settings, deletes what it keeps
         on your phone. Achievements and the copy of your run in Google Play Games are in your Google account:
-        you can delete them in the settings of the Google Play Games app. There is nothing on any server of
-        ours to delete.</p>
+        you can delete them in the settings of the Google Play Games app. For what Unity has received about a purchase, write to us and we will pass your request on to Unity. There is nothing on any server of ours to delete.</p>
       </div>
     </section>
 
@@ -177,8 +181,7 @@
       <p class="section-label">Summary</p>
       <div class="prose">
         <p>No ads, no tracking, no server of ours. Your run is on your phone and, if you use Google Play Games,
-        in your own Google account. Google Play handles purchases. The Unity engine sends Unity anonymous
-        device information.</p>
+        in your own Google account. Google Play handles purchases, and Unity&rsquo;s purchasing module tells Unity about them. The Unity engine sends Unity technical device information.</p>
       </div>
     </section>
 
